@@ -1,0 +1,1 @@
+* On some occasions Windows installer do not delete old 2.x middleware some registry entrys, for example HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Cryptography\Calais\SmartCards\EstEID National ID Card (IB-3742)
