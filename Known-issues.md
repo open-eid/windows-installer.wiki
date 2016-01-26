@@ -1,3 +1,4 @@
 * On some occasions Windows installer do not delete old 2.x middleware some registry entrys, for example HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Cryptography\Calais\SmartCards\EstEID National ID Card (IB-3742)
 * Atrfilter and Windows Explorer extension are signed with SHA-1 signature. Replacement on those modules with SHA-2 family signature is scheduled when Microsoft has deprecation policy for code signing signature SHA-1 http://blogs.technet.com/b/pki/archive/2013/11/12/sha1-deprecation-policy.aspx (IB-3848)
 * On some occasions Windows installer cannot not delete (access denied error) some registry entries "HKEY_CURRENT_USER\Software\Microsoft\Internet Explorer\Approved Extensions" and install will fail. Workaround is to delete mentionied registry key (IB-1760)
+* Windows installer starting version 3.12 does not uninstall old root certificates anymore installed by older Windows installers.
