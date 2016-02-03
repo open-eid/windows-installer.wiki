@@ -1,1 +1,1 @@
-Administrator
+* Since v3.12, Windows installer installs only onepin-opensc-pkcs11 module since this module is used for Firefox authentication, for full PKCS11 support OpenSC package could be used https://github.com/OpenSC/OpenSC
