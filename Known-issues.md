@@ -3,4 +3,4 @@
 * On some occasions Windows installer cannot not delete (access denied error) some registry entries "HKEY_CURRENT_USER\Software\Microsoft\Internet Explorer\Approved Extensions" and install will fail. Workaround is to delete mentionied registry key (IB-1760)
 * Since v3.12, Windows installer does not uninstall old root certificates that were installed by older Windows installers.
 * Since v3.12, Windows installer does not close automatically during uninstall Open-EID programs running currently, files are deleted but programs left running (partially non functional). (IB-4299)
-* Since v3.12, Windows installer installs only onepin-opensc-pkcs11 module since this module is used for Firefox authentication, for full PKCS11 support OpenSC package could be used https://github.com/OpenSC/OpenSC
+* Since v3.12, Windows installer installs only onepin-opensc-pkcs11 module since this module is used for Firefox authentication, for full PKCS11 support (including eidenv module) OpenSC package could be used https://github.com/OpenSC/OpenSC
