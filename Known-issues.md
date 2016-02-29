@@ -4,3 +4,4 @@
 * Since v3.12, Windows installer does not uninstall old root certificates that were installed by older Windows installers.
 * Since v3.12, Windows installer does not close automatically during uninstall Open-EID programs running currently, files are deleted but programs left running (partially non functional). (IB-4299)
 * Since v3.12, Windows installer installs only onepin-opensc-pkcs11 module since this module is used for Firefox authentication, for full PKCS11 support (including eidenv module) OpenSC package could be used https://github.com/OpenSC/OpenSC
+* Shell extension is not installed in case of 3.12.1 windows installer on 64 bit Windows (IB-4345)
