@@ -1,7 +1,0 @@
-* On some occasions Windows installer do not delete old 2.x middleware some registry entrys, for example HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Cryptography\Calais\SmartCards\EstEID National ID Card (IB-3742)
-* Atrfilter and Windows Explorer extension are signed with SHA-1 signature. Replacement on those modules with SHA-2 family signature is scheduled when Microsoft has deprecation policy for code signing signature SHA-1 http://blogs.technet.com/b/pki/archive/2013/11/12/sha1-deprecation-policy.aspx (IB-3848)
-* On some occasions Windows installer cannot not delete (access denied error) some registry entries "HKEY_CURRENT_USER\Software\Microsoft\Internet Explorer\Approved Extensions" and install will fail. Workaround is to delete mentionied registry key (IB-1760)
-* Since v3.12, Windows installer does not uninstall old root certificates that were installed by older Windows installers.
-* Since v3.12, Windows installer does not close automatically during uninstall Open-EID programs running currently, files are deleted but programs left running (partially non functional). (IB-4299)
-* Since v3.12, Windows installer installs only onepin-opensc-pkcs11 module since this module is used for Firefox authentication, for full PKCS11 support (including eidenv module) OpenSC package could be used https://github.com/OpenSC/OpenSC
-* Shell extension is not installed in case of 3.12.1 windows installer on 64 bit Windows (IB-4345)
